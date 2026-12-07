@@ -1,113 +1,154 @@
-# Fidel Shikokoti
+Fidel Shikokoti
 
-### Backend-focused Software Developer · Java · Spring Boot
+Software Engineer · Backend Systems · AI Product Engineering
 
-I build backend systems in Java and Spring Boot, with a focus on domain modeling, persistence, and testing. Most of my recent work is on software for places where the network can't be trusted: clinics, small businesses, and shared tools that have to stay consistent when things go wrong.
+I build software around real-world problems, with a focus on backend engineering, system design, and reliable data-driven applications.
 
-I'm looking for a team where I can contribute to real software and learn from experienced engineers.
+My work spans Java backend systems, offline-first applications, Android development, and product engineering. I enjoy understanding the problem before choosing the technology, making deliberate architectural decisions, and building systems that remain dependable under real-world constraints.
 
-[![GitHub](https://img.shields.io/badge/GitHub-mfalme1k0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mfalme1k0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-shikokoti--ikoha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shikokoti-ikoha)
+I'm currently expanding my work into AI product engineering while deepening my understanding of distributed systems and software architecture.
 
----
-
-## Featured Work
-
-| Project | What it is | Stack | Status |
-| --- | --- | --- | --- |
-| [**Matibabu**](https://github.com/mfalme1k0/matibabu) | Offline-first EMR for low-connectivity health centres | Java, Spring Boot, JPA, Flyway, SQLite, PostgreSQL | Core clinical backend done; sync in progress |
-| [**Multi-user Rental Tracker**](https://github.com/mfalme1k0/multi-user-rental-tracker) | Shared rental library CLI, built with a team of three | Java 21, SQLite, ArchUnit, Docker | Complete; 100% line coverage |
-| [**Ratibu 2.0**](https://github.com/mfalme1k0/Ratibu2.0) | Offline-first business management backend | Java 21, Spring Boot, PostgreSQL, Flyway | Early implementation; architecture documented |
-| [**Ratibu**](https://github.com/mfalme1k0/Ratibu) | Android appointment-booking app (solo project) | Kotlin, Jetpack Compose, Firebase | Released through v1.0.30 |
+""GitHub" (https://img.shields.io/badge/GitHub-mfalme1k0-181717?style=flat-square&logo=github&logoColor=white)" (https://github.com/mfalme1k0) ""LinkedIn" (https://img.shields.io/badge/LinkedIn-shikokoti--ikoha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/shikokoti-ikoha)
 
 ---
 
-### Matibabu: Offline-First EMR for Low-Connectivity Health Centres
+Selected Work
 
-`Java` `Spring Boot` `Spring Security` `JPA/Hibernate` `MapStruct` `Flyway` `SQLite` `PostgreSQL` `GitHub Actions`
-
-An electronic medical record system for clinics that can't rely on internet access. The repository is under my account, and other developers contribute through pull requests.
-
-**What's implemented**
-
-- Patients, encounters (with an enforced `ACTIVE → DISCHARGED / CANCELLED` lifecycle), medical records, and clinical data (vitals, observations, diagnoses, treatments)
-- Clean Architecture / DDD layering: the domain layer has no dependency on Spring or persistence
-- Session-based authentication with Spring Security
-- Flyway migrations, SQLite for local/offline use and PostgreSQL for the server
-- Central exception handling, automated tests, and ADRs for major decisions
-
-**My contributions include** facility and department modelling, patient bean refactors, repository adapter cleanup, seeded starter medicines, CORS configuration, and the initial PWA frontend design.
-
-**Where it stands:** the core clinical workflow works. The frontend is in progress, remote synchronization is the next milestone, and DHIS2 integration is planned after that.
+Project| What it is| Stack| Status
+"Matibabu" (https://github.com/mfalme1k0/matibabu)| Offline-first electronic medical records for low-connectivity health centres| Java, Spring Boot, SQLite, PostgreSQL| Core clinical workflow implemented
+"Marquee" (https://github.com/mfalme1k0/marquee)| Shared film-screening catalogue API built without a web framework| Java 21, SQLite, Gson| Complete
+"Multi-user Rental Tracker" (https://github.com/mfalme1k0/multi-user-rental-tracker)| Multi-user rental library CLI built by a team of three| Java 21, SQLite, ArchUnit, Docker| Complete
+"Ratibu" (https://github.com/mfalme1k0/Ratibu)| Android appointment-booking application| Kotlin, Jetpack Compose, Firebase| Released through v1.0.30
+"Ratibu 2.0" (https://github.com/mfalme1k0/Ratibu2.0)| Offline-first business management backend| Java 21, Spring Boot, PostgreSQL| Early implementation
 
 ---
 
-### Multi-user Rental Tracker: A Shared Rental Library
+Project Highlights
 
-`Java 21` `SQLite` `Maven` `ArchUnit` `JUnit 5` `Docker` `Logback`
+Matibabu — Offline-First EMR
 
-A command-line application where multiple users register, list items, browse each other's listings, rent them, and confirm returns. Built as a team of three, with reviewed pull requests throughout.
+"Java" "Spring Boot" "Spring Security" "JPA/Hibernate" "MapStruct" "Flyway" "SQLite" "PostgreSQL"
 
-- **Five-layer architecture enforced by ArchUnit tests**, so layering rules fail the build instead of living in a wiki
-- **Rules enforced in the service layer and again in the database**: ownership checks, an item state machine (`AVAILABLE`, `RENTED`, `UNLISTED`), `CHECK` constraints, foreign keys, and a partial unique index allowing at most one active rental per item
-- Password hashing, centralized validation, and structured logging that never records credentials
-- **100% line coverage and 99.7% branch coverage** (the one missed branch is a compiler-generated try-with-resources path, documented in the README)
-- Dockerized with a persistent database volume
+An electronic medical record system designed for healthcare facilities that cannot depend on continuous internet access.
 
-I worked on it as one of three developers, including the CI workflow and its protections.
+- Clinical workflows covering patients, encounters, vitals, observations, diagnoses, and treatments.
+- Clean Architecture and domain-driven design principles.
+- Enforced encounter lifecycle: "ACTIVE → DISCHARGED / CANCELLED".
+- SQLite for local operation and PostgreSQL for server deployment.
+- Facility and department modelling to support facility-level organisation and reporting.
+- Architectural Decision Records documenting significant design choices.
+
+My contributions include facility and department modelling, patient bean refactors, repository adapter cleanup, starter medicine data, CORS configuration, and initial PWA frontend design.
+
+The core clinical workflow is implemented. Frontend development is ongoing, with remote synchronization and DHIS2 integration planned.
+
+Marquee — Film Screening Catalogue API
+
+"Java 21" "SQLite" "JDBC" "Gson" "JUnit 5" "Maven"
+
+A shared film-screening catalogue exposed through an HTTP and JSON API. Multiple users can work with the same catalogue through a single database.
+
+- Built using Java's built-in HTTP server, without a web framework.
+- SQLite persistence through JDBC, without an ORM.
+- CRUD operations for films, genres, and screenings.
+- Search, filtering, and pagination.
+- Server-managed IDs and timestamps, with input validation.
+- Structured logging to stderr, an append-only file, and a database event table.
+- Credential redaction, log sanitisation, and concurrency handling.
+- Unit, database integration, logger, and HTTP integration tests.
+
+The architecture follows:
+
+"Handler → Service → Repository → SQLite"
+
+The project reports 100% line and branch coverage.
+
+Role: Project lead, working with two other developers.
+
+Multi-user Rental Tracker — Shared Rental Library
+
+"Java 21" "SQLite" "Maven" "ArchUnit" "JUnit 5" "Docker"
+
+A command-line application where users register, list items, browse listings, rent items, and confirm returns.
+
+- Five-layer architecture enforced through ArchUnit tests.
+- Business rules enforced in services and database constraints.
+- Item lifecycle state machine: "AVAILABLE", "RENTED", "UNLISTED".
+- Ownership checks, foreign keys, check constraints, and partial unique indexes.
+- Password hashing, centralised validation, and structured logging.
+- Dockerised with persistent database storage.
+- 100% line coverage and 99.7% branch coverage.
+
+Built collaboratively by a team of three, with reviewed pull requests and CI protections.
+
+Ratibu — Android Appointment Booking
+
+"Kotlin" "Jetpack Compose" "Firebase" "WorkManager"
+
+A solo Android application connecting customers with service providers.
+
+Features include authentication, provider discovery, appointment booking and management, in-app chat, notifications, and reminders.
+
+Developed through multiple iterations and versioned releases, reaching v1.0.30.
+
+Ratibu 2.0 — Offline-First Business Management
+
+"Java 21" "Spring Boot" "PostgreSQL" "Flyway" "Spring Security"
+
+A backend system for small businesses covering shops, workers, clients, bookings, payments, expenses, and cash reconciliation.
+
+I started with domain modelling and architecture decisions, documenting aggregates, membership and authorisation, financial rules, and synchronisation design through ADRs.
+
+Implemented: Business, Shop, and Account vertical slices, including domain logic, persistence, application services, REST APIs, and tests.
+
+Designed but not yet implemented: Remaining aggregates, JWT authentication, and the synchronisation engine.
 
 ---
 
-### Ratibu 2.0: Offline-First Business Management
+Technical Skills
 
-`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `Spring Security`
-
-A backend for small businesses covering shops, workers, clients, bookings, payments, expenses, and cash reconciliation. I started with the domain and architecture decisions (aggregates, membership and authorization, financial rules, sync and conflict resolution) and documented them as ADRs before writing feature code.
-
-**Implemented so far:** the Business, Shop, and Account vertical slices, each taken from domain through persistence, application service, REST API, and tests. Client-generated stable IDs make business creation idempotent, which is the first piece of the offline sync design.
-
-**Designed but not yet built:** the remaining aggregates, JWT authentication, and the synchronization engine.
-
----
-
-### Ratibu: Android Appointment Booking App
-
-`Kotlin` `Jetpack Compose` `Firebase` `WorkManager`
-
-A solo project for connecting customers with service providers: authentication, provider discovery, appointment booking and management, in-app chat, notifications, and reminders. It went through many iterations and versioned releases (current release v1.0.30), with CI workflows in the repository.
+Area| Technologies and Practices
+Backend| Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MapStruct, REST API design
+Data| PostgreSQL, SQLite, SQL, JDBC, Flyway
+Testing| JUnit 5, ArchUnit, JaCoCo, integration testing, real database testing
+Architecture| Domain-driven design, Clean Architecture, ADRs, offline-first systems
+DevOps & Tools| Git, GitHub Actions, Maven, Docker
+Frontend & Mobile| Kotlin, Jetpack Compose, TypeScript, Next.js, Firebase, Express
 
 ---
 
-## Technical Skills
+Engineering Approach
 
-| Area | Skills |
-| --- | --- |
-| **Backend** | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MapStruct, REST API design, Maven |
-| **Data** | PostgreSQL, SQLite, SQL, Flyway migrations, schema constraints |
-| **Quality** | JUnit 5, ArchUnit, JaCoCo, integration testing against real databases, structured logging |
-| **Practices** | Domain modeling, Clean Architecture, ADRs, Git workflows with pull requests, GitHub Actions, Docker |
-| **Also used** | Kotlin, Jetpack Compose, Firebase, TypeScript, Next.js, Express |
+I care about putting responsibilities in the right place:
 
----
+- Business rules belong in the domain.
+- Application services coordinate behaviour.
+- Persistence layers enforce data integrity.
+- Architectural decisions should be documented and revisited when necessary.
+- Tests should verify actual behaviour, including interactions with real databases.
 
-## How I Work
-
-I try to put each rule in the right place: business rules in the domain, orchestration in services, and integrity guarantees in the database. I write down significant decisions as ADRs, and I test behavior against real databases instead of relying on mocks alone.
+I value collaborative development, code reviews, clear technical communication, and understanding why a system is designed a particular way.
 
 ---
 
-## Currently Learning
+Currently Exploring
 
-Offline-first synchronization, conflict resolution, distributed systems, and system design.
-
----
-
-## Open to Opportunities
-
-Backend and software developer roles, especially Java and Spring Boot, on teams that value testing and clear architecture.
+- AI product engineering
+- Offline-first synchronisation and conflict resolution
+- Distributed systems
+- System design and software architecture
 
 ---
 
-## Contribution Activity
+Open to Opportunities
+
+I'm interested in contributing to production software, particularly backend engineering, Java and Spring Boot development, and AI-enabled products.
+
+I value teams where I can take responsibility, contribute meaningfully, learn from experienced engineers, and grow through building real systems.
+
+---
+
+Contribution Activity
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph-dark.svg">
