@@ -1,157 +1,188 @@
-Fidel Shikokoti
+<h1 align="center">Fidel Shikokoti</h1>
+<h3 align="center">Software Engineer — Backend · Java / Kotlin</h3>
 
-Software Engineer · Backend Systems · AI Product Engineering
+<p align="center">
+  Building backend and application software with a focus on Java, Spring Boot, APIs, databases, testing, and maintainable system design.
+</p>
 
-I build software around real-world problems, with a focus on backend engineering, system design, and reliable data-driven applications.
+<p align="center">
+  <a href="https://github.com/mfalme1k0"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-mfalme1k0-181717?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shikokoti-ikoha"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+</p>
 
-My work spans Java backend systems, offline-first applications, Android development, and product engineering. I enjoy understanding the problem before choosing the technology, making deliberate architectural decisions, and building systems that remain dependable under real-world constraints.
-
-I'm currently expanding my work into AI product engineering while deepening my understanding of distributed systems and software architecture.
-
-""GitHub" (https://img.shields.io/badge/GitHub-mfalme1k0-181717?style=flat-square&logo=github&logoColor=white)" (https://github.com/mfalme1k0) ""LinkedIn" (https://img.shields.io/badge/LinkedIn-shikokoti--ikoha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/shikokoti-ikoha)
-
----
-
-Selected Work
-
-Project| What it is| Stack| Status
-"Matibabu" (https://github.com/mfalme1k0/matibabu)| Offline-first electronic medical records for low-connectivity health centres| Java, Spring Boot, SQLite, PostgreSQL| Core clinical workflow implemented
-"Marquee" (https://github.com/mfalme1k0/marquee)| Shared film-screening catalogue API built without a web framework| Java 21, SQLite, Gson| Complete
-"Multi-user Rental Tracker" (https://github.com/mfalme1k0/multi-user-rental-tracker)| Multi-user rental library CLI built by a team of three| Java 21, SQLite, ArchUnit, Docker| Complete
-"Ratibu" (https://github.com/mfalme1k0/Ratibu)| Android appointment-booking application| Kotlin, Jetpack Compose, Firebase| Released through v1.0.30
-"Ratibu 2.0" (https://github.com/mfalme1k0/Ratibu2.0)| Offline-first business management backend| Java 21, Spring Boot, PostgreSQL| Early implementation
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#technical-skills">Skills</a> ·
+  <a href="#featured-work">Featured Work</a> ·
+  <a href="#other-projects">Other Projects</a> ·
+  <a href="#open-to-opportunities">Opportunities</a> ·
+  <a href="#contribution-activity">Activity</a>
+</p>
 
 ---
 
-Project Highlights
+## About
 
-Matibabu — Offline-First EMR
+I'm a software engineer focused on backend development, primarily working with Java and Spring Boot. My experience spans backend systems, Android applications, and web applications, and I'm currently concentrating on building reliable software through domain modeling, API design, persistence, testing, and clear application architecture.
 
-"Java" "Spring Boot" "Spring Security" "JPA/Hibernate" "MapStruct" "Flyway" "SQLite" "PostgreSQL"
+I enjoy solving problems where the important part isn't only getting the feature to work, but understanding how the system should be structured so it remains maintainable as requirements grow.
 
-An electronic medical record system designed for healthcare facilities that cannot depend on continuous internet access.
-
-- Clinical workflows covering patients, encounters, vitals, observations, diagnoses, and treatments.
-- Clean Architecture and domain-driven design principles.
-- Enforced encounter lifecycle: "ACTIVE → DISCHARGED / CANCELLED".
-- SQLite for local operation and PostgreSQL for server deployment.
-- Facility and department modelling to support facility-level organisation and reporting.
-- Architectural Decision Records documenting significant design choices.
-
-My contributions include facility and department modelling, patient bean refactors, repository adapter cleanup, starter medicine data, CORS configuration, and initial PWA frontend design.
-
-The core clinical workflow is implemented. Frontend development is ongoing, with remote synchronization and DHIS2 integration planned.
-
-Marquee — Film Screening Catalogue API
-
-"Java 21" "SQLite" "JDBC" "Gson" "JUnit 5" "Maven"
-
-A shared film-screening catalogue exposed through an HTTP and JSON API. Multiple users can work with the same catalogue through a single database.
-
-- Built using Java's built-in HTTP server, without a web framework.
-- SQLite persistence through JDBC, without an ORM.
-- CRUD operations for films, genres, and screenings.
-- Search, filtering, and pagination.
-- Server-managed IDs and timestamps, with input validation.
-- Structured logging to stderr, an append-only file, and a database event table.
-- Credential redaction, log sanitisation, and concurrency handling.
-- Unit, database integration, logger, and HTTP integration tests.
-
-The architecture follows:
-
-"Handler → Service → Repository → SQLite"
-
-The project reports 100% line and branch coverage.
-
-Role: Project lead, working with two other developers.
-
-Multi-user Rental Tracker — Shared Rental Library
-
-"Java 21" "SQLite" "Maven" "ArchUnit" "JUnit 5" "Docker"
-
-A command-line application where users register, list items, browse listings, rent items, and confirm returns.
-
-- Five-layer architecture enforced through ArchUnit tests.
-- Business rules enforced in services and database constraints.
-- Item lifecycle state machine: "AVAILABLE", "RENTED", "UNLISTED".
-- Ownership checks, foreign keys, check constraints, and partial unique indexes.
-- Password hashing, centralised validation, and structured logging.
-- Dockerised with persistent database storage.
-- 100% line coverage and 99.7% branch coverage.
-
-Built collaboratively by a team of three, with reviewed pull requests and CI protections.
-
-Ratibu — Android Appointment Booking
-
-"Kotlin" "Jetpack Compose" "Firebase" "WorkManager"
-
-A solo Android application connecting customers with service providers.
-
-Features include authentication, provider discovery, appointment booking and management, in-app chat, notifications, and reminders.
-
-Developed through multiple iterations and versioned releases, reaching v1.0.30.
-
-Ratibu 2.0 — Offline-First Business Management
-
-"Java 21" "Spring Boot" "PostgreSQL" "Flyway" "Spring Security"
-
-A backend system for small businesses covering shops, workers, clients, bookings, payments, expenses, and cash reconciliation.
-
-I started with domain modelling and architecture decisions, documenting aggregates, membership and authorisation, financial rules, and synchronisation design through ADRs.
-
-Implemented: Business, Shop, and Account vertical slices, including domain logic, persistence, application services, REST APIs, and tests.
-
-Designed but not yet implemented: Remaining aggregates, JWT authentication, and the synchronisation engine.
+I'm currently looking for opportunities to contribute to real software products, work with experienced engineers, and continue developing as a backend/software engineer.
 
 ---
 
-Technical Skills
+## Technical Skills
 
-Area| Technologies and Practices
-Backend| Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MapStruct, REST API design
-Data| PostgreSQL, SQLite, SQL, JDBC, Flyway
-Testing| JUnit 5, ArchUnit, JaCoCo, integration testing, real database testing
-Architecture| Domain-driven design, Clean Architecture, ADRs, offline-first systems
-DevOps & Tools| Git, GitHub Actions, Maven, Docker
-Frontend & Mobile| Kotlin, Jetpack Compose, TypeScript, Next.js, Firebase, Express
-
----
-
-Engineering Approach
-
-I care about putting responsibilities in the right place:
-
-- Business rules belong in the domain.
-- Application services coordinate behaviour.
-- Persistence layers enforce data integrity.
-- Architectural decisions should be documented and revisited when necessary.
-- Tests should verify actual behaviour, including interactions with real databases.
-
-I value collaborative development, code reviews, clear technical communication, and understanding why a system is designed a particular way.
+| Category                 | Skills                                                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| **Backend**              | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Maven                                         |
+| **Software Engineering** | OOP, Domain Modeling, Clean Architecture, SOLID, Application Services, Repository Pattern, API Design, Automated Testing |
+| **Databases**            | PostgreSQL, SQLite, SQL, Database Design, Flyway                                                                         |
+| **Mobile**               | Kotlin, Android, Jetpack Compose, Firebase                                                                               |
+| **Web**                  | TypeScript, JavaScript, Next.js, Express, HTML, CSS, Bootstrap                                                           |
+| **Tools**                | Git, GitHub, Linux, IntelliJ IDEA, Postman                                                                               |
 
 ---
 
-Currently Exploring
+## Featured Work
 
-- AI product engineering
-- Offline-first synchronisation and conflict resolution
+### Matibabu — Offline-First Electronic Medical Records Platform
+
+`Java` `Spring Boot` `Spring Security` `JPA/Hibernate` `PostgreSQL` `SQLite` `Flyway`
+
+A collaborative healthcare platform designed for environments where reliable internet connectivity cannot always be assumed.
+
+Current backend work includes:
+
+- Patient registration and management
+- Clinical encounters and medical records
+- Clinical observations, diagnoses, vitals, and treatments
+- Medicines and referrals
+- Healthcare facilities and departments
+- Authentication and role-based authorization
+- Persistence through repository abstractions, and database migrations with Flyway
+- REST API development and automated testing
+- Foundations for offline synchronization
+
+This project has given me practical experience working on a larger codebase with domain logic, application services, persistence, security, APIs, testing, and collaborative Git workflows.
+
+### TraceFinder — Java Log Analysis & Security-Focused Reporting Tool
+
+`Java` `Maven` `JUnit 5` `CLI`
+
+A Java command-line application for parsing logs, analysing activity, applying configurable rules, and generating structured reports — with a heavy focus on reliability and defensive input handling.
+
+Key areas include:
+
+- Streaming and bounded file processing, with strict UTF-8 validation
+- File and line-size limits, and time-window filtering
+- Configurable severity rules and structured exception handling
+- Malformed and hostile input handling
+- Clear separation of parsing, analysis, and reporting
+- Extensive automated tests
+
+TraceFinder reflects my interest in building software that behaves predictably not only with valid input, but also when things go wrong.
+
+### Ratibu 2.0 — Offline-First Business Management Platform
+
+`Java` `Spring Boot` `PostgreSQL` `Flyway` `Spring Security`
+
+An architecture-first platform for small businesses covering business operations, workers, clients, bookings, payments, expenses, financial events, and reporting.
+
+Current work focuses on establishing the backend foundation, including:
+
+- Domain and aggregate modeling, and application services
+- Authentication, authorization, and financial business rules
+- Database migrations and offline-first synchronization strategy
+- Idempotent operations and conflict-resolution design
+- Architecture Decision Records
+
+### Ratibu — Android Appointment Booking Application
+
+`Kotlin` `Jetpack Compose` `Firebase` `WorkManager`
+
+An individual Android application for appointment and session booking, featuring authentication, service-provider profiles, appointment management, realtime chat, notifications, reminders, local caching, and network-aware application behaviour.
+
+This project provided hands-on experience with Kotlin, Android application architecture, asynchronous operations, Firebase, local state, and production-style mobile concerns.
+
+---
+
+## Engineering Focus
+
+My current development path runs from Java and Spring Boot into backend development — APIs, databases, security, and testing — and from there into domain modeling and system design.
+
+I'm particularly interested in backend systems where business rules, data, reliability, and system boundaries matter. I'm also actively developing my understanding of:
+
 - Distributed systems
-- System design and software architecture
+- Offline-first architecture
+- Synchronization and conflict resolution
+- Database design and testing strategies
+- System design
 
 ---
 
-Open to Opportunities
+## How I Approach Engineering
 
-I'm interested in contributing to production software, particularly backend engineering, Java and Spring Boot development, and AI-enabled products.
+I try to understand the problem before reaching for an implementation. Questions I regularly ask include:
 
-I value teams where I can take responsibility, contribute meaningfully, learn from experienced engineers, and grow through building real systems.
+> Where does this business rule belong?
+>
+> What should this component be responsible for?
+>
+> What happens when the network disappears?
+>
+> What happens when input is malformed?
+>
+> Can this behaviour be tested independently?
+>
+> If the requirements change, how much of the system needs to change?
+
+This approach has increasingly shaped how I design and implement software.
 
 ---
 
-Contribution Activity
+## Other Projects
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph.svg">
-</picture>
+- **[Nyumbani](https://github.com/mfalme1k0/nyumbani)** — real-estate platform using Next.js, Express, PostgreSQL, and JWT authentication
+- **[sik0-tech](https://github.com/mfalme1k0/sik0-tech)** — tech website built with HTML, CSS, and Bootstrap
+- **GreenDay Bank** — Java command-line banking application
+
+My earlier web and Android work gave me a broad application-development foundation, while my recent projects have increasingly moved toward backend engineering and system design.
+
+---
+
+## Open to Opportunities
+
+I'm interested in opportunities involving:
+
+- Backend development, Java / Spring Boot, API development
+- Database-driven applications
+- Software engineering, system design and architecture
+- Collaborative engineering teams
+
+I'm particularly interested in environments where I can contribute to production software, learn from experienced engineers, and take on increasingly complex engineering problems.
+
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/shikokoti-ikoha) · [GitHub](https://github.com/mfalme1k0)
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/mfalme1k0?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph.svg">
+      <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph.svg">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>Pac-Man munches through my contribution graph, regenerated automatically by GitHub Actions.</sub></p>
+
+---
+
+<p align="center">
+  <em>Building software, learning deeply, and solving increasingly complex problems.</em><br>
+  <code>Java</code> · <code>Backend Engineering</code> · <code>Kotlin</code> · <code>System Design</code>
+</p>
