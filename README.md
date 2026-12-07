@@ -171,9 +171,9 @@ I'm particularly interested in environments where I can contribute to production
 <p align="center">
   <a href="https://github.com/mfalme1k0?tab=overview">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph.svg">
-      <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/main/dist/pacman-contribution-graph.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph.svg">
+      <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/mfalme1k0/mfalme1k0/output/pacman-contribution-graph.svg">
     </picture>
   </a>
 </p>
