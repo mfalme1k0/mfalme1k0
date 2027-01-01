@@ -62,7 +62,7 @@ An experimental local AI research workflow exploring specialist agents, tool reg
 
 ## Credentials & Learning
 
-- Kood Nairobi — Software Engineering Programme
+- Kood Nairobi — AI Ready Product Engineering Programme
 - eMobilis — Full Stack Software Development
 - IBM — Professional learning credentials across AI, data science and analytics
 
